@@ -310,5 +310,13 @@
     "summary": "Remotion 视频质量 Harness 脚手架",
     "detail": "把文案、相对帧绑定、音频规范化与视觉质检固化进脚手架，缩小前沿模型与轻量模型做程序化视频的差距；含双轨字幕稿、分镜任务卡、两遍响度处理、静帧联系表与 H.264 成片渲染。",
     "tech": "Node.js 20+ / Remotion 4.x，Python 辅助脚本（ffmpeg、Pillow）；MIT"
+  },
+  {
+    "name": "github-project-index",
+    "cat": "skill",
+    "form": "Agent Skill + Python 脚本",
+    "summary": "GitHub 项目索引自动刷新与发布",
+    "detail": "抓取账号全部公开仓库并对比新增，生成可检索、可筛选的 HTML 与 Markdown 索引；同步门户首页开源统计、发布索引子路径并做公网验收，换电脑只需改配置。",
+    "tech": "Agent Skill + Python 3 标准库、gh CLI、PowerShell 发布脚本；Apache-2.0"
   }
 ]
