@@ -1,0 +1,314 @@
+[
+  {
+    "name": "ai-enterprise-handbook",
+    "cat": "work",
+    "form": "研究手册 + 离线知识站",
+    "summary": "多智能体协同与企业数智化转型手册",
+    "detail": "以经营获利为目标，从影响利润的业务约束出发重设岗位、知识、流程与权责；用 HAH 改善人与人协作、A2A 组织智能体任务交接，以提效、增质、降低试错成本与创新四维检验。含七册研究原稿、Word/PDF 分册、图谱、岗位实训包与离线 ROI 测算器。",
+    "tech": "Markdown / HTML / Word / PDF；离线单页知识站 + GitHub Pages；未指定开放许可"
+  },
+  {
+    "name": "DOMINIC_PPT",
+    "cat": "work",
+    "form": "Agent Skill + 离线动效实验室",
+    "summary": "课件动效与跨页平滑切换 v2",
+    "detail": "先写清学生前后两页应看懂什么再设计动作，覆盖逐字错位、画外埋点、多图轮播、时间轴跟随、原位展开、总览、指针反馈与滚动显现；附离线动效实验室、基础转场图鉴、原生 PPTX Morph 生成器与双端差异检查。",
+    "tech": "HTML / JavaScript + Python 3.10+，原生 PPTX OOXML；无 README（说明见 SKILL.md）"
+  },
+  {
+    "name": "research-redblue-coach",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "行业研究报告红蓝军质询教练",
+    "detail": "面向行业研究与投资研判报告，模拟投委会、风控财务、母基金 LP 与产业协同团队轮番挑刺；单轮单问引原句发难，7 列攻防台账分三档记账，连续两轮无新增硬伤收口，产出六节复盘报告并给定点改稿出口。",
+    "tech": "纯 Markdown Skill + references；MIT（GitHub 显示 NOASSERTION）"
+  },
+  {
+    "name": "research-socratic-coach",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "行业研究核心立意苏格拉底教练",
+    "detail": "动笔前由人定研究方向：围绕一线线索单轮单问，剥出隐含盈利前提、查统计口径缺口、推演下游反驳与周期下行，形成研究假设卡与赛道筛选标尺，划清必查、暂缓、排除三栏，产出七节探寻报告与核心立意书。",
+    "tech": "纯 Markdown Skill + references；MIT（GitHub 显示 NOASSERTION）"
+  },
+  {
+    "name": "apple-liquid-glass-deck",
+    "cat": "work",
+    "form": "Agent Skill + Python 工具链",
+    "summary": "Apple Liquid Glass 双轨演示文稿技能",
+    "detail": "遵循 apple.com 昼光画廊与 Liquid Glass 光学规范，一次交付单文件交互 HTML 与 100% 原生可编辑 pptx；图文解耦高对比、8 大画廊版型轮换、东亚字体防宋体回退，附四重自动质检与跨平台安装脚本。",
+    "tech": "Python + python-pptx / Pillow / lxml，HTML 模板；Apache-2.0"
+  },
+  {
+    "name": "year-end-coach",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "年终小结苏格拉底式深挖教练",
+    "detail": "以资深教练身份从具体事件逐件追问判断依据与选择，凝成可复用原则和核心思想；连续两轮无新洞察即自然收敛，15 轮硬上限，收口产出七节探寻报告并给两条成文出口。",
+    "tech": "纯 Markdown Skill；MIT（GitHub 显示 NOASSERTION）"
+  },
+  {
+    "name": "report-redblue-coach",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "工作汇报的多视角预演教练",
+    "detail": "六套领导视角逐轮质疑汇报原稿，员工先自修，卡住才给参考答法；三档分级与 6 轮上限保证收敛，产出六节复盘报告，并在终版与交接提示词之间二选一。",
+    "tech": "纯 Markdown Skill；WorkBuddy；MIT"
+  },
+  {
+    "name": "skills-radar",
+    "cat": "skill",
+    "form": "Web 应用 + 每日复核",
+    "summary": "中文互联网 Skills 专家推荐雷达",
+    "detail": "从专家真实工作流筛选值得先装的 Agent Skills 与开源工具，维护来源状态，配每日来源复核脚本与静态站点。",
+    "tech": "TypeScript / vinext、Cloudflare D1 + Drizzle、GitHub Actions"
+  },
+  {
+    "name": "scenario-discovery-guide",
+    "cat": "work",
+    "form": "Agent Skill",
+    "summary": "场景挖掘探索助手",
+    "detail": "组合 5W1H、AEIOU 与用户旅程地图，最多六轮把一句设想整理成可讨论、可验证的场景分析报告，另附教学示例与报告模板。",
+    "tech": "纯 Markdown Skill + references；轨道交通工作坊"
+  },
+  {
+    "name": "operations-red-blue-review",
+    "cat": "work",
+    "form": "Agent Skill",
+    "summary": "业务方案红蓝对抗与复核助手",
+    "detail": "红队针对方案提出有依据的挑战，蓝队逐条回应修订，主持人按事实判断；附主持建议、合成教学案例与变化事件。",
+    "tech": "纯 Markdown Skill + agents 配置"
+  },
+  {
+    "name": "rail-transition-mentor",
+    "cat": "work",
+    "form": "Agent Skill",
+    "summary": "轨道交通建设转运营岗导师",
+    "detail": "借鉴《清单革命》与《应急管理》，把工程经历转成新岗位可用的能力清单、交接提醒、观察问题与复盘材料，附书籍依据。",
+    "tech": "纯 Markdown Skill；5 张能力卡 + 术语表"
+  },
+  {
+    "name": "patrick-collison-perspective",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "智能体经济行业推演机器",
+    "detail": "把 Collison 对智能体经济的六个可检验部件与 Stripe 五级商业阶梯做成推演流程，输出阶段、概率与可证伪前兆，附学术文献配重。",
+    "tech": "纯 Markdown Skill + 研究语料；MIT"
+  },
+  {
+    "name": "reddit-brand-watch",
+    "cat": "work",
+    "form": "Agent Skill + Python",
+    "summary": "Reddit 品牌声量监控周报",
+    "detail": "按品牌、产品线、SKU 批量检索 Reddit 讨论，脚本填充链接、赞数、评论数与高赞片段，交付前逐条核验引用。",
+    "tech": "Python + Shell；免 Key 检索路径；MIT"
+  },
+  {
+    "name": "why-startups-fail-skill",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "创业失败模式风险诊断",
+    "detail": "依据《Why Startups Fail》七种失败模式组织 13 张能力卡，另有风险诊断室追问与压力测试，先给风险提示再给路线图。",
+    "tech": "纯 Markdown + HTML 海报；MIT（GitHub 显示 NOASSERTION）"
+  },
+  {
+    "name": "garry-tan-perspective",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "陈嘉兴创业教练操作系统",
+    "detail": "汇集 7 个心智模型、14 条决策启发式、6 个强迫性提问与 4 档 scope，附 gstack/gbrain 工具包与表达特征研究。",
+    "tech": "纯 Markdown + HTML 海报；MIT（GitHub 显示 NOASSERTION）"
+  },
+  {
+    "name": "peter-thiel-perspective",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "彼得·蒂尔思维操作系统",
+    "detail": "以 7 个心智模型、14 条决策启发式和 2026 环境基线，用从 0 到 1 的视角拆解创业项目并给出起步建议。",
+    "tech": "纯 Markdown + HTML 海报；MIT（GitHub 显示 NOASSERTION）"
+  },
+  {
+    "name": "mom-test-skill",
+    "cat": "biz",
+    "form": "Agent Skill",
+    "summary": "客户访谈技能与陪练",
+    "detail": "把《The Mom Test》蒸馏为 12 张能力卡，配模拟客户陪练：5 档起始态度、14 分制评分与原文依据点评。",
+    "tech": "纯 Markdown + HTML 海报；MIT（GitHub 显示 NOASSERTION）"
+  },
+  {
+    "name": "classroom-copilot",
+    "cat": "work",
+    "form": "Agent Skill",
+    "summary": "可携带的课堂学习助手",
+    "detail": "支持课堂记录、提问、图示、复习、测验、闪卡与费曼演练，以 Markdown 会话保存进度，并写明课堂隐私与授权边界。",
+    "tech": "纯 Markdown Skill 2.0 + agents 配置；MIT"
+  },
+  {
+    "name": "sales-roleplay-solo",
+    "cat": "work",
+    "form": "Agent Skill + Python",
+    "summary": "中文顾问式销售单人陪练",
+    "detail": "由当前会话扮演客户与教练，Python 负责音频播放、菜单、规则、状态、进度与报告，含 DLC 内容与多组评测用例。",
+    "tech": "Python + Skill；GitHub Pages；MIT"
+  },
+  {
+    "name": "socratic-galaxy",
+    "cat": "biz",
+    "form": "Agent Skill + 工作台",
+    "summary": "问启星河商业问题探寻",
+    "detail": "从经营困惑出发的苏格拉底式探寻 Skill，含会话 CLI、证据边界与研究协议；单 HTML 是 Standalone 交互外壳原型。",
+    "tech": "TypeScript / JavaScript + Node CLI；GitHub Pages"
+  },
+  {
+    "name": "open-agent-platform-comparison",
+    "cat": "web",
+    "form": "单文件 HTML 站点",
+    "summary": "三大开源 Agent 入口比较",
+    "detail": "四个自包含页面：总览比较 Hermes Agent、Reasonix 与 DeepSeek Harness，另给市场营销、财务、人力三个岗位的接入实操指南。",
+    "tech": "纯 HTML，内联 CSS 与 SVG；GitHub Pages"
+  },
+  {
+    "name": "word-training-proposal-skill",
+    "cat": "work",
+    "form": "Agent Skill",
+    "summary": "企业培训方案 Word 排版技能",
+    "detail": "为培训与课程方案提供 7 类客户风格、封面/数据卡/方法框等元素规范，以及 8 大类 40 多项质量检查点。",
+    "tech": "纯 Markdown Skill"
+  },
+  {
+    "name": "book-to-skill-factory",
+    "cat": "skill",
+    "form": "Agent Skill / playbook",
+    "summary": "拆书成课成 Skill 生产链",
+    "detail": "把一本书加工成学习档案、企业课程与可执行 Skill 三态资产，含资料审计到成果生产的完整流程与 12 条实战踩坑记录。",
+    "tech": "纯 Markdown Skill；MIT"
+  },
+  {
+    "name": "video-content-intelligence-skill",
+    "cat": "skill",
+    "form": "Agent Skill + Python CLI",
+    "summary": "视频文字稿分析与文档生成",
+    "detail": "从抖音视频链接或已有文字稿出发，完成转录、清洗、分类、七维分析与 Word/Markdown/JSON 导出，支持可信宿主载荷与容错批处理。",
+    "tech": "Python 3.11+，Pydantic / HTTPX / Typer / python-docx；可选 faster-whisper"
+  },
+  {
+    "name": "article-to-infographic-skill",
+    "cat": "skill",
+    "form": "Agent Skill + Python",
+    "summary": "短文转 16:9 SVG 信息图",
+    "detail": "按内容密度自动决定单页或分页，内置画布与防遮挡规范，verify_svg.py 检查 XML、越界、重叠、遮挡与贴边。",
+    "tech": "Python + Skill；MIT"
+  },
+  {
+    "name": "listener-field-console",
+    "cat": "web",
+    "form": "单文件 HTML 工具",
+    "summary": "聆听者对话场域雷达",
+    "detail": "把会议或销售文字稿分析成场域模型：U 型理论四层聆听、人物画像、关系网络与言外之意，点击证据可定位原文。",
+    "tech": "单文件 HTML，浏览器本地处理不上传"
+  },
+  {
+    "name": "report-to-video",
+    "cat": "skill",
+    "form": "Agent Skill",
+    "summary": "报告转旁白短视频",
+    "detail": "把报告、文章、Word 或 PPT 整理成 16:9 旁白短视频：先定制作合同，再排 5 到 8 场分镜、写口播稿、配同步字幕。",
+    "tech": "纯 Markdown Skill；依赖 Node、FFmpeg 与 TTS"
+  },
+  {
+    "name": "book-to-diagram-skill",
+    "cat": "skill",
+    "form": "Agent Skill / playbook",
+    "summary": "拆书到全书概论信息图",
+    "detail": "端到端流程覆盖资料审计、书籍决策卡、知识地图、L2 精读、命题证据矩阵与 16:9 SVG 全书概论图，结论可回到原书页码。",
+    "tech": "纯 Markdown Skill + SVG 示例；MIT"
+  },
+  {
+    "name": "gptimg2-4-office",
+    "cat": "skill",
+    "form": "Agent Skill + 落地页",
+    "summary": "办公视觉物料生成技能",
+    "detail": "为信息图、讲解图示、文档封面、幻灯片视觉与单页 HTML 提供生成规范，仓库同时发布静态介绍页。",
+    "tech": "纯 Markdown Skill + HTML 落地页；GitHub Pages"
+  },
+  {
+    "name": "qiuzhi-aitable-skill",
+    "cat": "work",
+    "form": "Agent Skill + Python",
+    "summary": "专业数据分析 AI Table 工作流",
+    "detail": "覆盖数据准备、质量体检、业务规则计算、探索分析、可视化看板、分析报告与汇报追问预测，附表格画像和看板构建脚本。",
+    "tech": "Python 脚本 + Skill + 质量检查清单"
+  },
+  {
+    "name": "ai-business-radar",
+    "cat": "web",
+    "form": "Web 应用",
+    "summary": "AI 商业情报终端",
+    "detail": "面向 MBA/DBA 学生与企业经营者的商业情报终端，含 API 路由、终端界面与静态导出；README 仍保留 vinext starter 模板说明。",
+    "tech": "TypeScript / vinext、D1 + Drizzle、GitHub Actions"
+  },
+  {
+    "name": "dify-enterprise-thinking-map",
+    "cat": "web",
+    "form": "单文件 HTML 站点",
+    "summary": "Dify 企业应用思想动态图",
+    "detail": "供课堂展示的 Dify 落地视图，覆盖思想地图、落地闭环、课堂 Demo 与治理边界。",
+    "tech": "单页 HTML；GitHub Pages"
+  },
+  {
+    "name": "product-manager-skillset",
+    "cat": "work",
+    "form": "Agent Skill / 元技能",
+    "summary": "AI 产品经理四工作流元技能",
+    "detail": "把 PM 方法论市场、AI 能力边界校准、快速原型 MCP 流程、产品与增长顾问四个工作流打包成一个路由入口。",
+    "tech": "纯 Markdown Skill；Codex；MIT"
+  },
+  {
+    "name": "ai-consulting-daily-kit",
+    "cat": "work",
+    "form": "Skill 工具包",
+    "summary": "AI 咨询晨报工具包",
+    "detail": "信息源打分后生成 AI 应用晨报，联动 Obsidian 知识库，产出短帖、周选题与月度 VLOG 候选，附 macOS 安装脚本。",
+    "tech": "Skill + Shell + Obsidian；推荐 Hermes Agent 与 Codex；MIT"
+  },
+  {
+    "name": "digital-fortune-rhythm-skill",
+    "cat": "web",
+    "form": "Agent Skill",
+    "summary": "数字占卜师人格蒸馏实验",
+    "detail": "以现代占卜师为研究原型的可运行 Skill v0.6，含话语体系、交互流程、品牌资产、匿名案例库与六个维度的研究资料。",
+    "tech": "纯 Markdown + 品牌资源；MIT"
+  },
+  {
+    "name": "SuveyTool4MBA",
+    "cat": "web",
+    "form": "Web 应用",
+    "summary": "MBA/DBA 商业决策验证工具",
+    "detail": "把业务痛点转成研究问题，完成问卷设计、数据体检与统计分析，再借 AI 提示词产出管理层导向的叙事和报告。数据留在浏览器本地。",
+    "tech": "Vite + React + TypeScript + Tailwind；GitHub Pages"
+  },
+  {
+    "name": "html_simpleeditor",
+    "cat": "web",
+    "form": "单文件 HTML 站点",
+    "summary": "单文件 HTML 风险仪表盘项目页",
+    "detail": "README 只写明这是单文件 HTML 风险仪表盘的项目站点，页面细节与功能说明尚待补充。",
+    "tech": "纯 HTML；GitHub Pages"
+  },
+  {
+    "name": "ai-dba-home-updater",
+    "cat": "skill",
+    "form": "Agent Skill + Python CLI",
+    "summary": "AI-DBA 门户首页更新助手",
+    "detail": "抓取新发布的单页工具并校验公网 200 与重复，提炼统一风格简介卡片，同步递增首页作品数与全页统计；改动前备份，原子替换并做四处 SHA-256 校验，失败自动回滚，兼容 Antigravity / Codex / Claude Code。",
+    "tech": "Python 3 标准库 + 系统 ssh/scp；复用 ai-dba-static-publish 的 config 凭据；README 声明 MIT，仓库暂无 LICENSE 文件"
+  },
+  {
+    "name": "remotion-video-harness",
+    "cat": "skill",
+    "form": "Agent Skill + Remotion 脚手架",
+    "summary": "Remotion 视频质量 Harness 脚手架",
+    "detail": "把文案、相对帧绑定、音频规范化与视觉质检固化进脚手架，缩小前沿模型与轻量模型做程序化视频的差距；含双轨字幕稿、分镜任务卡、两遍响度处理、静帧联系表与 H.264 成片渲染。",
+    "tech": "Node.js 20+ / Remotion 4.x，Python 辅助脚本（ffmpeg、Pillow）；MIT"
+  }
+]

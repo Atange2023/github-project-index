@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{--bg:#f5f7fa;--card:#ffffff;--ink:#121b2e;--muted:#5a677c;--line:#dfe5ed;--accent:#002fa7;--accent-soft:#eaf0ff;--ok:#0b7a5b;--radius:14px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:1480px;margin:0 auto;padding:36px 24px 64px}
+header{margin-bottom:26px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--accent)}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.2;margin:12px 0 10px;letter-spacing:-.02em}
+.sub{color:var(--muted);font-size:15px;max-width:900px}
+.sub a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:14px;margin:26px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--accent)}
+.stat span{display:block;font-size:14px;font-weight:700;margin-top:6px}
+.stat small{color:var(--muted);font-size:12px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 12px 32px rgba(20,35,70,.05)}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+input[type=search],select{font:inherit;font-size:14px;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);outline:none}
+input[type=search]{flex:1;min-width:220px}
+input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.chip{font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.count{margin-left:auto;color:var(--muted);font-size:13px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:1240px}
+thead th{position:sticky;top:0;background:#f8fafc;text-align:left;font-size:12px;letter-spacing:.04em;color:var(--muted);font-weight:700;padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+thead th.sortable{cursor:pointer;user-select:none}
+thead th.sortable:hover{color:var(--accent)}
+tbody td{padding:14px;border-bottom:1px solid #edf1f6;vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fbfcff}
+.idx{color:var(--muted);font-variant-numeric:tabular-nums;width:44px}
+.repo a{font-weight:700;color:var(--accent);text-decoration:none;word-break:break-word}
+.repo a:hover{text-decoration:underline}
+.repo small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-weight:700;white-space:nowrap}
+.tag.biz{background:#fff1e8;color:#a24700}
+.tag.work{background:#eaf7ef;color:var(--ok)}
+.tag.web{background:#f2ecff;color:#6134b5}
+.summary{font-weight:700;min-width:170px}
+.detail{color:#33405a;min-width:300px;max-width:430px}
+.tech{color:var(--muted);font-size:13px;min-width:190px;max-width:250px}
+.date{color:var(--muted);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.site a{color:var(--accent);font-size:13px;text-decoration:none;white-space:nowrap}
+.site a:hover{text-decoration:underline}
+.site span{color:#a3adbb;font-size:13px}
+.lic{font-size:12px;color:var(--muted);white-space:nowrap}
+.empty{padding:48px;text-align:center;color:var(--muted)}
+footer{margin-top:20px;color:var(--muted);font-size:13px}
+footer p{margin:6px 0}
+code{background:#eef2f8;padding:1px 5px;border-radius:4px;font-size:12px}
+@media(max-width:720px){.wrap{padding:22px 14px 48px}.toolbar{padding:14px}.chips{padding:12px 14px}.count{margin-left:0;flex-basis:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">__EYEBROW__</div>
+  <h1>__HEADING__</h1>
+  <p class="sub">__SUBTITLE__</p>
+</header>
+<section class="stats" id="stats"></section>
+<section class="panel">
+  <div class="toolbar">
+    <input type="search" id="q" placeholder="搜索项目名、定位、能力或技术栈" aria-label="搜索项目">
+    <select id="sort" aria-label="排序方式">
+      <option value="pushed">最近推送</option>
+      <option value="created">创建时间</option>
+      <option value="name">项目名称</option>
+      <option value="cat">主题分组</option>
+    </select>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="scroll">
+    <table>
+      <thead><tr>
+        <th>#</th><th class="sortable" data-sort="name">项目</th><th class="sortable" data-sort="cat">主题</th>
+        <th>一句话定位</th><th>核心内容</th><th>形态与技术</th>
+        <th class="sortable" data-sort="pushed">在线 / 更新</th><th>许可证</th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+</section>
+<footer>
+__FOOTER__
+</footer>
+</div>
+<script id="rows" type="application/json">__DATA__</script>
+<script>
+const rows=JSON.parse(document.getElementById('rows').textContent);
+const cats=__CATS__;
+const $=id=>document.getElementById(id);
+let active='全部',kw='',order='pushed';
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderStats(){
+  const items=[
+    [rows.length,'公开仓库','全部为自有非 Fork'],
+    [rows.filter(r=>r.page).length,'启用 Pages','可直接在线访问'],
+    [Object.keys(cats).length,'主题分组','按项目主线归类'],
+    [rows.filter(r=>r.lic.startsWith('MIT')).length,'MIT 许可','其中正文为 MIT、GitHub 显示 NOASSERTION 的 '+rows.filter(r=>r.lic.startsWith('MIT')&&/NOASSERTION/.test(r.tech)).length+' 个']
+  ];
+  $('stats').innerHTML=items.map(x=>`<div class="stat"><b>${x[0]}</b><span>${x[1]}</span><small>${x[2]}</small></div>`).join('');
+}
+function renderChips(){
+  const all=['全部',...Object.values(cats)];
+  $('chips').innerHTML=all.map(c=>`<button class="chip ${c===active?'on':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+  $('chips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{active=b.dataset.cat;renderChips();render()});
+}
+function view(){
+  let a=rows.filter(r=>(active==='全部'||r.cat===active)&&(!kw||[r.name,r.summary,r.detail,r.tech,r.cat].join(' ').toLowerCase().includes(kw)));
+  const key=order==='cat'?(r=>r.cat):(r=>r[order]);
+  a.sort((x,y)=>{const p=key(x),q=key(y);return order==='name'||order==='cat'?String(p).localeCompare(String(q),'zh-CN'):String(q).localeCompare(String(p))});
+  return a;
+}
+function render(){
+  const a=view();
+  $('count').textContent=`显示 ${a.length} / ${rows.length} 个项目`;
+  $('tbody').innerHTML=a.length?a.map((r,i)=>`<tr>
+    <td class="idx">${String(i+1).padStart(2,'0')}</td>
+    <td class="repo"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a><small>GitHub 仓库</small></td>
+    <td><span class="tag ${r.catKey}">${esc(r.cat)}</span></td>
+    <td class="summary">${esc(r.summary)}</td>
+    <td class="detail">${esc(r.detail)}</td>
+    <td class="tech">${esc(r.tech)}</td>
+    <td>${r.page?`<div class="site"><a href="${esc(r.page)}" target="_blank" rel="noopener">在线站点 ↗</a></div>`:''}<div class="date">${esc(r.pushed)}</div></td>
+    <td class="lic">${esc(r.lic)}</td>
+  </tr>`).join(''):'<tr><td colspan="8" class="empty">没有匹配的项目，换个关键词试试。</td></tr>';
+}
+$('q').addEventListener('input',e=>{kw=e.target.value.trim().toLowerCase();render()});
+$('sort').addEventListener('change',e=>{order=e.target.value;render()});
+document.querySelectorAll('th.sortable').forEach(th=>th.onclick=()=>{$('sort').value=th.dataset.sort;order=th.dataset.sort;render()});
+renderStats();renderChips();render();
+</script>
+</body>
+</html>

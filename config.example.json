@@ -1,0 +1,41 @@
+{
+  "github_user": "your-github-username",
+  "work_dir": "D:/WorkBuddy/temp/github-audit",
+  "out_dir": "D:/WorkBuddy/文档制作/GitHub项目索引",
+  "index_basename": "GitHub项目索引",
+  "categories": {
+    "biz": "商业决策与创业教练",
+    "skill": "Skill 生产与知识加工",
+    "work": "业务运营与培训工具",
+    "web": "Web 应用与在线可视化"
+  },
+  "site": {
+    "public_base": "https://ai-dba.top",
+    "slug": "github-projects",
+    "eyebrow": "GitHub 项目全景索引",
+    "title": "GitHub 项目索引 · {user}",
+    "heading": "{user} 公开仓库一览",
+    "publish_script": "C:/path/to/skills/ai-dba-server-deploy/scripts/publish-static-html.ps1",
+    "known_hosts": "C:/Users/<you>/.ssh/known_hosts",
+    "ssh_key": "C:/path/to/.ssh/<your-server-key>",
+    "ssh_host": "root@<server-ip>",
+    "portal_root": "/root/<portal-dir>"
+  },
+  "homepage": {
+    "local_file": "D:/WorkBuddy/temp/ai-dba-homepage/index.html",
+    "remote_file": "/root/<portal-dir>/index.html",
+    "repo_count_label": "个公开仓库",
+    "pages_label": "启用 Pages",
+    "cat_label": "主题分组",
+    "repo_label": "公开仓库"
+  },
+  "notes": {
+    "md_extra": [
+      "许可证按仓库实际情况记录：有 LICENSE 的写许可证名，没有 LICENSE 的标记为「未标注」，使用前请先与作者确认授权。"
+    ],
+    "footer_extra": [
+      "许可证按仓库实际情况记录；未指定开放许可的仓库标记为「未标注」。",
+      "仓库体积、议题数等动态指标未纳入表格；项目定位与能力描述取自各仓库 README 与 SKILL.md，README 缺失或为模板的内容已在表中注明。"
+    ]
+  }
+}
