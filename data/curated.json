@@ -318,5 +318,61 @@
     "summary": "GitHub 项目索引自动刷新与发布",
     "detail": "抓取账号全部公开仓库并对比新增，生成可检索、可筛选的 HTML 与 Markdown 索引；同步门户首页开源统计、发布索引子路径并做公网验收，换电脑只需改配置。",
     "tech": "Agent Skill + Python 3 标准库、gh CLI、PowerShell 发布脚本；Apache-2.0"
+  },
+  {
+    "name": "sculta-3dgs-midi-scene",
+    "cat": "skill",
+    "form": "Agent Skill",
+    "summary": "Sculta+3DGS+MIDI 全链路三维场景与视频技能",
+    "detail": "面向三维网页与一镜到底宣传视频创作者，整合 Sculta 参数化水密建模、Three.js 自动盒投影 UV 与 512px PBR 贴图、30–40 万微粒 3D 高斯泼溅室内、gm.dls 交响 MIDI 配乐与防拉伸 16:9 高清直录，附十轮实战避坑手册。",
+    "tech": "Agent Skill（SKILL.md + 避坑手册）；Sculta / Three.js / 3DGS / spessasynth_core；MIT"
+  },
+  {
+    "name": "substack-magazine-brief",
+    "cat": "skill",
+    "form": "Agent Skill + Python 引擎",
+    "summary": "Substack 纽约时报风电子杂志日报/周刊引擎",
+    "detail": "基于 Substack 一线信息源打造电子杂志水准中文日报与周刊的双轨引导技能：零外部 SDK 依赖并发抓取、SQLite 去重、16K 防截断深读、5 段式主编体、双轨配图（AIGC 版画插画+原文一手图表 Base64 内联）及同步印刷级 A4 PDF 与 OPML。",
+    "tech": "Python 3 标准库 + PyYAML + 无头 Chrome/Edge PDF 导出（含 28 源模板与仿真样刊）；MIT"
+  },
+  {
+    "name": "svg-diagram-architect",
+    "cat": "skill",
+    "form": "Agent Skill",
+    "summary": "SVG 图示架构师 2.0",
+    "detail": "将商业案例、技术争议和流程绘成可编辑 SVG。支持快速绘图、专业图解和本质图解，可接收 Essence Lens 的分析稿，提供中文示例、反例测试和浏览器文字边界检查。",
+    "tech": "Markdown / SVG / Python / Playwright（可选） · MIT"
+  },
+  {
+    "name": "d2c-ad-compliance-guard",
+    "cat": "skill",
+    "form": "Agent Skill",
+    "summary": "2026 多平台广告法与 AIGC 合规预审教练",
+    "detail": "面向抖音、小红书、视频号、天猫文案与脚本的双轨合规预审技能：支持单条边聊边审与熟手整批脚本批量排雷，覆盖广告法极限词、无特证功效、过期检测报告、好评返现及 2026 AI 内容标识红线，并输出高转化平替稿。",
+    "tech": "纯 Markdown（SKILL.md + 2026 平台红线表与测试样例）；MIT"
+  },
+  {
+    "name": "d2c-review-miner",
+    "cat": "skill",
+    "form": "Agent Skill",
+    "summary": "电商差评与退货真因排查教练",
+    "detail": "面向消费品牌与电商运营的双轨诊断技能：支持新手分步理清排查目标，也支持熟手直接上传任意中文表头的原始评论/退货表；自动剔除刷单好评、识别五星反讽差评并穿透不想要了表面退因，输出派活改良清单。",
+    "tech": "纯 Markdown（SKILL.md + 反例参考与仿真 CSV）；MIT"
+  },
+  {
+    "name": "funnel-net-roi-simulator",
+    "cat": "skill",
+    "form": "Agent Skill + Python 脚本",
+    "summary": "2026 短视频/漫剧推广净 ROI 算账教练",
+    "detail": "面向电商老板与运营的双轨引导算账技能：新手逐轮追问理清产品、玩法、预算与退货底数，熟手直接传多计划表格批量测算排序；后台 Python 脚本精确扣减退货与履约损耗，内置 4 项反例自检。",
+    "tech": "Agent Skill + Python 3 标准库（零依赖）；MIT"
+  },
+  {
+    "name": "essence-lens",
+    "cat": "skill",
+    "form": "Agent Skill",
+    "summary": "本质透镜：从现象到可验证的解释",
+    "detail": "面向 AI 作者、应用专家和商学院学习者，明确分析视角与责任主体，比较不同解释，用反例检验机制，提出可逆试验。可独立分析，或将洞察交给绘图、写作、课件与视频工具。",
+    "tech": "Markdown / JSON 交接示例 · MIT"
   }
 ]
