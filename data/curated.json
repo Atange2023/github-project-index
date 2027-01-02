@@ -339,8 +339,8 @@
     "name": "svg-diagram-architect",
     "cat": "skill",
     "form": "Agent Skill",
-    "summary": "SVG 图示架构师 2.0",
-    "detail": "将商业案例、技术争议和流程绘成可编辑 SVG。支持快速绘图、专业图解和本质图解，可接收 Essence Lens 的分析稿，提供中文示例、反例测试和浏览器文字边界检查。",
+    "summary": "SVG 图示架构师 2.1",
+    "detail": "将商业案例、技术争议与经典问答绘成可编辑的中文 SVG。用关系图呈现交换条件，以「七处征心」示范如何画出提问者与答案的回路，检查删去关键关系后结论是否仍成立。",
     "tech": "Markdown / SVG / Python / Playwright（可选） · MIT"
   },
   {
@@ -371,8 +371,8 @@
     "name": "essence-lens",
     "cat": "skill",
     "form": "Agent Skill",
-    "summary": "本质透镜：从现象到可验证的解释",
-    "detail": "面向 AI 作者、应用专家和商学院学习者，明确分析视角与责任主体，比较不同解释，用反例检验机制，提出可逆试验。可独立分析，或将洞察交给绘图、写作、课件与视频工具。",
+    "summary": "本质透镜 1.1 · 追问隐含前提",
+    "detail": "面向 AI 作者与应用专家，从分析视角、责任主体和隐含前提出发，用反例比较解释。借「七处征心」辨别多次改答后仍保留的判断，区分原文与解读，可将分析交给绘图技能。",
     "tech": "Markdown / JSON 交接示例 · MIT"
   }
 ]
